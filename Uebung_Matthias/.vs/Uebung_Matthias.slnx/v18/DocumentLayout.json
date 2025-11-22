@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Temp\\Matthias_BZT_Uebung\\Uebung\\Uebung_Matthias\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0058C97-6451-4BAD-81B0-DA40EB6F4212}|Uebung_Matthias\\Uebung_Matthias.csproj|c:\\temp\\matthias_bzt_uebung\\uebung\\uebung_matthias\\uebung_matthias\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0058C97-6451-4BAD-81B0-DA40EB6F4212}|Uebung_Matthias\\Uebung_Matthias.csproj|solutionrelative:uebung_matthias\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0058C97-6451-4BAD-81B0-DA40EB6F4212}|Uebung_Matthias\\Uebung_Matthias.csproj|c:\\temp\\matthias_bzt_uebung\\uebung\\uebung_matthias\\uebung_matthias\\components\\pages\\matthias_antonucci.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C0058C97-6451-4BAD-81B0-DA40EB6F4212}|Uebung_Matthias\\Uebung_Matthias.csproj|solutionrelative:uebung_matthias\\components\\pages\\matthias_antonucci.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Temp\\Matthias_BZT_Uebung\\Uebung\\Uebung_Matthias\\Uebung_Matthias\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Uebung_Matthias\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Temp\\Matthias_BZT_Uebung\\Uebung\\Uebung_Matthias\\Uebung_Matthias\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Uebung_Matthias\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T14:22:27.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Matthias_Antonucci.razor",
+              "DocumentMoniker": "C:\\Temp\\Matthias_BZT_Uebung\\Uebung\\Uebung_Matthias\\Uebung_Matthias\\Components\\Pages\\Matthias_Antonucci.razor",
+              "RelativeDocumentMoniker": "Uebung_Matthias\\Components\\Pages\\Matthias_Antonucci.razor",
+              "ToolTip": "C:\\Temp\\Matthias_BZT_Uebung\\Uebung\\Uebung_Matthias\\Uebung_Matthias\\Components\\Pages\\Matthias_Antonucci.razor",
+              "RelativeToolTip": "Uebung_Matthias\\Components\\Pages\\Matthias_Antonucci.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T14:19:45.669Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
